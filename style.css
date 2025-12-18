@@ -108,3 +108,27 @@ body {
     box-shadow: 0 18px 35px rgba(0, 0, 0, 0.3);
     transform: translateY(-6px);
 }
+
+.talen-tabel {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.talen-tabel th,
+.talen-tabel td {
+    padding: 8px;
+    text-align: left;
+}
+.talen-tabel th {
+    background-color: #c9a992;
+    color: #fff;
+    font-weight: 600;
+}
+.talen-tabel tr:nth-child(odd) td {
+    background-color: #f3e4d9;
+}
+.talen-tabel tr:nth-child(even) td {
+    background-color: #ead2c3;
+}
