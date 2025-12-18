@@ -1,11 +1,12 @@
 .profile-img {
     width: 250px;
     height: 380px;
-    border-radius: 50%;
+    border-radius: 15px;
     object-fit: cover;
     display: block;
     margin: 0 auto 25px;
 }
+
 * {
     margin: 0;
     padding: 0;
@@ -89,14 +90,21 @@ body {
     line-height: 1.7;
     color: #4b3a30;
 }
-
-/* TIMELINE */
-.timeline {
-    list-style: none;
-}
-
 .timeline li {
     font-size: 14px;
     margin-bottom: 15px;
     line-height: 1.6;
+}
+.profile-img {
+    width: 250px;
+    height: 380px;
+    border-radius: 15px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 25px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+.profile-img:hover {
+    box-shadow: 0 18px 35px rgba(0, 0, 0, 0.3);
+    transform: translateY(-6px);
 }
