@@ -132,3 +132,43 @@ body {
 .talen-tabel tr:nth-child(even) td {
     background-color: #ead2c3;
 }
+.footer {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    background-color: #c7a894;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 30px;
+    border-radius: 18px;
+    font-size: 14px;
+    gap: 20px;
+}
+.footer-left,
+.footer-center,
+.footer-right {
+    flex: 1;
+    white-space: nowrap;
+}
+.footer-center {
+    text-align: center;
+    font-weight: 600;
+}
+
+.footer-right {
+    text-align: right;
+}
+.top-button {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    background-color: #8b6a58;
+    padding: 10px 16px;
+    border-radius: 8px;
+    white-space: nowrap;
+    transition: background-color 0.3s ease;
+}
+.top-button:hover {
+    background-color: #6f5242;
+}
